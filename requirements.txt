@@ -1,0 +1,8 @@
+# Core ETL runtime — enough to run `python -m src.pipeline` and `pytest`.
+# Versions are pinned to known-good releases; bump deliberately.
+
+pandas==2.2.2
+duckdb==1.0.0
+
+# Testing
+pytest==8.2.2

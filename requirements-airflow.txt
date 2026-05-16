@@ -1,0 +1,14 @@
+# Airflow is heavy and version-sensitive — install separately from the core
+# runtime so unit tests / CI don't have to wait for it.
+#
+# The official recommendation is to install Airflow with a constraints file
+# that matches your Python version.  Example for Python 3.11:
+#
+#   AIRFLOW_VERSION=2.9.2
+#   PYTHON_VERSION=3.11
+#   CONSTRAINTS="https://raw.githubusercontent.com/apache/airflow/constraints-${AIRFLOW_VERSION}/constraints-${PYTHON_VERSION}.txt"
+#   pip install "apache-airflow==${AIRFLOW_VERSION}" --constraint "${CONSTRAINTS}"
+#
+# After Airflow itself is installed, install the rest:
+
+-r requirements.txt
